@@ -532,3 +532,9 @@ Copyright © 2026 ma3iich · based on ox_inventory, copyright © 2023 Overextend
 The interface sources are in `web/src` (`cd web && npm install && npm run build`).
 
 </details>
+
+---
+
+**Du même auteur :** [Pure Multicharacter](https://github.com/ma3iich/pure_multicharacter), choix du perso sur la plage, arrivée en avion et choix du lieu en taxi (payant).
+
+**Also by ma3iich:** [Pure Multicharacter](https://github.com/ma3iich/pure_multicharacter), character selection on the beach, arrival by plane and taxi spawn (paid).
